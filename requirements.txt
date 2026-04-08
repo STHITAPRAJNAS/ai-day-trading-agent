@@ -9,3 +9,5 @@ schedule>=1.2.0
 dash>=2.10.0
 plotly>=5.15.0
 feedparser>=6.0.10
+# Hedge fund tracking
+lxml>=4.9.0
